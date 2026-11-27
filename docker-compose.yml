@@ -1,0 +1,10 @@
+
+services:
+  backend:
+    build: .
+    container_name: findback-backend
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./frontend/backend/findback.db:/app/findback.db
+    restart: unless-stopped
